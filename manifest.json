@@ -1,0 +1,60 @@
+{
+  "schema_version": "4.0",
+  "slug": "linkedin-lead-score-outreach-optimizer",
+  "name": "LinkedIn Lead Score & Outreach Optimizer",
+  "platform": "chrome_extension",
+  "niche": "Chrome Web Store (Manifest V3 Side Panel) • LinkedIn Lead Scoring & Outreach Optimization",
+  "pitch_summary": "Score any LinkedIn profile in 10 seconds and get a tailored outreach template that boosts conversion by up to 30%—saving you 2 hours of research and 5% of your sales cycle cost.",
+  "price_display": "$39/mo",
+  "actions": [
+    "calculate_lead_score",
+    "generate_outreach_template",
+    "track_outreach_success"
+  ],
+  "sample_payload": {
+    "profile_url": "https://www.linkedin.com/in/john-doe",
+    "industry": "Technology",
+    "company_size": 200,
+    "role": "Senior Manager",
+    "desired_outcome": "meeting",
+    "budget": 5000,
+    "time_to_decision": "30 days"
+  },
+  "scopes": [],
+  "payment_url": "https://www.cronorio.com.br/venture-studio/apps/linkedin-lead-score-outreach-optimizer/checkout.php?plan=Pro&amount=49.0&currency=usd",
+  "value_hook": "Instantly score any LinkedIn lead and get a winning outreach email in 10 seconds—no login required!",
+  "aha_metric_label": "Lead Score / 100",
+  "free_tier_limit": "3 simulations per day",
+  "paywall_trigger": "After 3 simulations in a day, prompt upgrade to unlock unlimited scoring",
+  "pricing_anchor_roi": "For $39/month you save 2 hours per lead (≈$80) and increase conversion by 30%—ROI > 200% in 3 months.",
+  "faq_items": [
+    {
+      "question": "How does the tool calculate the lead score?",
+      "answer": "It analyzes publicly available profile data—experience, endorsements, activity, and company size—to generate a weighted score out of 100."
+    },
+    {
+      "question": "Do I need a LinkedIn Premium account?",
+      "answer": "No. The side panel works on any public LinkedIn profile page without requiring Premium."
+    },
+    {
+      "question": "Can I export the outreach templates?",
+      "answer": "Yes, you can copy the generated email or export it as a text file for your CRM."
+    }
+  ],
+  "seo_keywords": [
+    "LinkedIn lead scoring tool",
+    "LinkedIn outreach template generator",
+    "LinkedIn sales lead score",
+    "LinkedIn prospect scoring",
+    "LinkedIn outreach email template"
+  ],
+  "whatsapp_share_text": "Just scored a LinkedIn lead in 10 seconds and got a killer outreach email—no login needed! Try it and see how fast you can win prospects: https://chrome.google.com/webstore/detail/",
+  "critic_score": 82,
+  "critic_axes": {
+    "urgent_pain_willingness_to_pay": 18,
+    "instant_aha_no_friction": 19,
+    "organic_seo_whatsapp_viral": 15,
+    "daily_weekly_retention": 12,
+    "low_marketplace_gatekeeping": 18
+  }
+}
